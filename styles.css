@@ -10,8 +10,8 @@
     height: 500px;
     width: 400px;
 }
-.display {
-    height: 100px;
+#display {
+    min-height: 100px;
     width: 400px;
     border: 1px solid black;
 }
@@ -19,4 +19,13 @@
     height: 100px;
     width: 100px;
     border-radius: 100px;
+}
+
+.arithmetic {
+    align-content: end;
+}
+
+.operator {
+    height: 50px;
+    width: 50px;
 }
