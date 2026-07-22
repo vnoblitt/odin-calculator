@@ -75,7 +75,7 @@ equalsButton.addEventListener("click", () => {
 
 function evaluate(expression) {
     let splitEval = expression.split(" ");
-    let num = 0;
+    let num = splitEval[0];
     for (let i = 0; i < splitEval.length; i++) {
         if (splitEval[i] == "+") {
             num += add(splitEval[i-1], splitEval[i+1]);
