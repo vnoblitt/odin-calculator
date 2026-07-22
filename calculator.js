@@ -74,6 +74,7 @@ equalsButton.addEventListener("click", () => {
 });
 
 function evaluate(expression) {
+    display.textContent = "";
     let splitEval = expression.split(" ");
     let num = splitEval[0];
     for (let i = 0; i < splitEval.length; i++) {
